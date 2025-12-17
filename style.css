@@ -1,0 +1,95 @@
+/* 1. Setări generale și Font (Cerința 4) */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Tipul de font */
+    background-color: #e9ecef; /* Culoare de fundal pagină */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Stilizare Header */
+header {
+    background-color: #1a2a6c; /* Culoare fundal închisă */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 3. Stilizare Secțiuni (Cerința 4 - Culori de fundal și margini) */
+section {
+    background-color: #ffffff; /* Culoare de fundal pentru secțiuni */
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 4. Titluri și Secțiuni de text (Cerința 4 - Culoare font) */
+h2 {
+    color: #b21f1f; /* Culoare specifică pentru titluri */
+    border-bottom: 2px solid #b21f1f;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #1a2a6c;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* 5. Tabel - Dimensiuni și Margini (Cerința 4) */
+table {
+    width: 100%; /* Dimensiune tabel */
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid #dee2e6; /* Marginile tabelului */
+}
+
+th {
+    background-color: #1a2a6c;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* 6. Imagini - Margini rotunde și Opacitate (Cerința 4) */
+img {
+    border-radius: 25px;   /* Margini rotunde la imagini */
+    opacity: 0.7;          /* Opacitatea imaginii (70%) */
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    transition: opacity 0.4s ease; /* Tranziție fină pentru opacitate */
+}
+
+/* Efect vizual: când pui mouse-ul pe imagine, devine clară */
+img:hover {
+    opacity: 1;
+}
+
+/* Stil specific pentru containerul slideshow-ului */
+#container-imagini {
+    text-align: center;
+    min-height: 300px;
+}
+
+/* Subsolul paginii */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #777;
+}
